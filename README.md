@@ -6,12 +6,13 @@
 
 Görevlerini, toplantılarını, notlarını ve hatırlatıcılarını tek bir modern pencerede topla — verilerin kendi bilgisayarında şifreli kalsın.
 
-[https://img.shields.io/badge/S%C3%BCr%C3%BCm-v15.0.0-2563eb?style=flat-square]
-[https://img.shields.io/badge/Platform-Windows%2010%20%2F%2011%20(64--bit]-0ea5e9?style=flat-square)
-[https://img.shields.io/badge/Mimari-Offline--First%20%26%20AES--256--GCM-10b981?style=flat-square]
-[https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-6366f1?style=flat-square]
+<p align="center">
+  <img src="https://img.shields.io/badge/S%C3%BCr%C3%BCm-v15.0.0-2563eb?style=flat-square" alt="Sürüm" />
+  <img src="https://img.shields.io/badge/Platform-Windows%2010%2F11%20%2864--bit%29-0ea5e9?style=flat-square" alt="Platform" />
+  <img src="https://img.shields.io/badge/Mimari-Offline--First%20%26%20AES--256--GCM-10b981?style=flat-square" alt="Gizlilik" />
+  <img src="https://img.shields.io/badge/Dil-T%C3%BCrk%C3%A7e-6366f1?style=flat-square" alt="Dil" />
+</p>
 
-</div>
 
 ---
 
